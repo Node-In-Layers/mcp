@@ -1,7 +1,7 @@
 import { JsonObj, OrmSearch } from 'functional-models'
 
 /**
- * 
+ *
  */
 export enum ModelAction {
   Save = 'save',
@@ -13,7 +13,7 @@ export enum ModelAction {
 }
 
 /**
- * 
+ *
  */
 export enum ModelActionToolName {
   Save = 'model_save',

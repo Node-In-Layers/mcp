@@ -25,6 +25,7 @@ export default [
       'config.*.mjs',
       'coverage/',
       'dist/',
+      'buildDocs/',
       'eslint.config.mjs',
       'node_modules/',
       'src/orval/',

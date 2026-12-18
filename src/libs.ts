@@ -169,7 +169,7 @@ export const isExecuteModelSearch = (
  * Checks if the data is a bulk insert model data.
  * @param data - The data to check.
  * @returns True if the data is a bulk insert model data, false otherwise.
- * @returns 
+ * @returns
  */
 export const isExecuteModelBulkInsert = (
   data: any
@@ -184,7 +184,7 @@ export const isExecuteModelBulkInsert = (
  * Checks if the data is a bulk delete model data.
  * @param data - The data to check.
  * @returns True if the data is a bulk delete model data, false otherwise.
- * @returns 
+ * @returns
  */
 export const isExecuteModelBulkDelete = (
   data: any
